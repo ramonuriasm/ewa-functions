@@ -1,0 +1,40 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Compiled output
+functions/lib/
+functions/dist/
+functions/*.js
+functions/*.js.map
+functions/*.d.ts
+
+# TypeScript cache
+functions/.tsbuildinfo
+
+# Firebase emulators and local data
+firebase-debug.log
+.firebaserc
+.firebase/
+.firestore/
+.storage/
+*.local
+
+# Environment files
+functions/.env
+functions/.env.*
+
+# VSCode settings
+.vscode/
+
+# Jest coverage
+functions/coverage/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+functions/logs/
